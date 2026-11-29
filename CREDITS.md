@@ -1,7 +1,7 @@
 # Credits
 
 ToB 2026 is a free, non-commercial remake of *Tower of Babel* by Pete Cooke. This file is the long form of the
-credits of ToB 2026 version 1.0.0; the game shows a short form in the Hall of Fame's CREDITS tab and in the main
+credits of ToB 2026 version 1.0.1; the game shows a short form in the Hall of Fame's CREDITS tab and in the main
 menu's ticker.
 
 ## The original game
@@ -147,8 +147,8 @@ Notes:
 ## Java runtime (in the player packages)
 
 The player packages for Windows and Linux contain a Java runtime made with `jlink` from **Eclipse Temurin
-21.0.8+9**, the OpenJDK build of the Eclipse Adoptium project, licensed under the GNU General Public License version
-2 with the Classpath Exception. Its source code: <https://github.com/adoptium/jdk21u/tree/jdk-21.0.8+9_adopt>. The
+21.0.13.1+2**, the OpenJDK build of the Eclipse Adoptium project, licensed under the GNU General Public License version
+2 with the Classpath Exception. Its source code: <https://github.com/adoptium/jdk21u/tree/jdk-21.0.13.1+2_adopt>. The
 runtime's licence and notice files are in its `legal/` folder in each package (`ToB2026/runtime/legal/` on Windows,
 `tob2026/lib/runtime/legal/` on Linux).
 

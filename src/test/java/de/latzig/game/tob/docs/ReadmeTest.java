@@ -20,6 +20,8 @@ class ReadmeTest {
     @Test
     void theReadmeStatesOriginPermissionDisclaimerLicencesAndHowToRun() throws IOException {
         String readme = PublishedDocs.read("README.md");
+        String version = PackageDocsTest.pom("<artifactId>tob2026</artifactId>\\s*<version>([^<]+)</version>")
+                .replace("-SNAPSHOT", "");
         for (String required : List.of("*Tower of Babel*", "Pete Cooke", "free PC version", "non-commercial",
                 "not affiliated with or endorsed by MicroProse", "will be removed", "mvn compile exec:java",
                 "-Dtob.userdir", "Java 21", "| F9, F10 |", "GNU General Public License 3.0 or later (`LICENSE`, the scope in `NOTICE`)",
@@ -27,7 +29,8 @@ class ReadmeTest {
                 "| Towers you build with the Tower Designer | yours |", "Marcus Pantel", "Chris Newcombe",
                 "[CREDITS.md](CREDITS.md)", "[docs/formats/README.md](docs/formats/README.md)",
                 // Phase 7c: the packages, where they keep the user data, how they are built
-                "## Playing", "`ToB2026-1.0.0-windows.zip`", "`ToB2026-1.0.0-linux.zip`", "`tob2026/bin/tob2026`",
+                "## Playing", "`ToB2026-" + version + "-windows.zip`",
+                "`ToB2026-" + version + "-linux.zip`", "`tob2026/bin/tob2026`",
                 "## Reporting problems", "`%APPDATA%\\ToB2026\\logs\\tob2026.log`",
                 "`~/.local/share/tob2026/logs/tob2026.log`", "`~/.local/share/tob2026`",
                 // fix wave (final review I1, M1): a release build after a normal one needs clean; the build tool

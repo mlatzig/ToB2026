@@ -42,8 +42,8 @@ Download the package for your system, unpack it anywhere and start the game; Jav
 
 | System | Package | Start |
 |---|---|---|
-| Windows 10 or 11, 64 bit | `ToB2026-1.0.0-windows.zip` | `ToB2026\ToB2026.exe` |
-| Linux, x86-64 | `ToB2026-1.0.0-linux.zip` | `tob2026/bin/tob2026` |
+| Windows 10 or 11, 64 bit | `ToB2026-1.0.1-windows.zip` | `ToB2026\ToB2026.exe` |
+| Linux, x86-64 | `ToB2026-1.0.1-linux.zip` | `tob2026/bin/tob2026` |
 
 The game needs a graphics card with OpenGL 3.2. It keeps your profiles, settings and own towers in
 `%APPDATA%\ToB2026` on Windows and in `~/.local/share/tob2026` on Linux (`$XDG_DATA_HOME/tob2026` if that is set);

@@ -6,7 +6,7 @@
 
     <groupId>de.latzig.game</groupId>
     <artifactId>tob2026</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <packaging>jar</packaging>
     <name>ToB 2026</name>
     <description>Remake of Pete Cooke's Tower of Babel (1989)</description>
@@ -21,7 +21,7 @@
         <exec.cleanupDaemonThreads>false</exec.cleanupDaemonThreads>
         <!-- Phase 7c: the JDK of the release build (Eclipse Temurin; its jlink runtime ships in the packages and
              CREDITS.md names it); the Linux package needs the same version in WSL (src/package/wsl-jdk.sh) -->
-        <tob.release.jdk>21.0.8+9</tob.release.jdk>
+        <tob.release.jdk>21.0.13.1+2</tob.release.jdk>
         <!-- Phase 7c fix wave (M7): fixed entry times in the game's jar, and (Zips.ENTRY_TIME, kept equal by
              ReleaseBuildTest) in the packages' ZIPs, so a rebuild of the same sources gives the same bytes -->
         <project.build.outputTimestamp>2026-10-19T00:00:00Z</project.build.outputTimestamp>

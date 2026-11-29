@@ -68,7 +68,7 @@ class PackageDocsTest {
         return PublishedDocs.read("CREDITS.md").replaceAll("\\s+", " ");
     }
 
-    private static String pom(String regex) throws IOException {
+    static String pom(String regex) throws IOException {
         Matcher matcher = Pattern.compile(regex).matcher(PublishedDocs.read("pom.xml"));
         assertTrue(matcher.find(), "pom.xml has " + regex);
         return matcher.group(1);

@@ -1,11 +1,11 @@
 #!/bin/sh
 # ToB 2026, Phase 7c decision 4: installs Eclipse Temurin for Linux x64 into $HOME/jdks (no root needed) for the
 # release build's Linux package. Run it once inside WSL, with the version of tob.release.jdk in pom.xml:
-#   wsl -d Ubuntu --exec sh /mnt/d/<project>/src/package/wsl-jdk.sh 21.0.8+9
+#   wsl -d Ubuntu --exec sh /mnt/d/<project>/src/package/wsl-jdk.sh 21.0.13.1+2
 # Downloads the JDK and its SHA-256 file from the Adoptium releases on GitHub, checks the archive and unpacks it to
 # $HOME/jdks/jdk-<version>. Does nothing if that JDK is already there.
 set -eu
-version="${1:?usage: wsl-jdk.sh VERSION, e.g. 21.0.8+9 (tob.release.jdk in pom.xml)}"
+version="${1:?usage: wsl-jdk.sh VERSION, e.g. 21.0.13.1+2 (tob.release.jdk in pom.xml)}"
 feature="${version%%.*}"
 target="$HOME/jdks/jdk-$version"
 if [ -x "$target/bin/jpackage" ]; then
